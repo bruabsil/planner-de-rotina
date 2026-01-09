@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planner de Rotina</title>
+    <link rel="stylesheet" href="frontend.index.css">
+</head>
+
+<body class="body">
+    <header>
+        <div class="destaque-logo">
+            <h1 class="logo">Planner de Rotina</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="secaçao-adicionar-tarefa">
+            <h2 class="tarefa-adicionar">Tarefas</h2>
+            <form>
+                <label class="text-tarefa">Digite sua tarefa:</label>
+                <input class="digite-tarefa" id="digite-sua-tarefa" type="text" placeholder="Digite sua tarefa aqui"
+                    required>
+                <button class="Adicionar-tarefa" type="submit">Adicionar Tarefa</button>
+            </form>
+        </section>
+
+        <h2 class="dia-selecione">selecione o dia</h2>
+
+        <div class="planner-conteiner">
+
+    <div class="dia" type="submit" >
+        <h3>Segunda</h3>
+        <button>+</button>
+        <ul id="segunda"></ul>
+    </div>
+
+    <div class="dia">
+        <h3>Terça</h3>
+        <button>+</button>
+        <ul id="terca"></ul>
+    </div>
+
+    <div class="dia">
+        <h3>Quarta</h3>
+        <button>+</button>
+        <ul id="quarta"></ul>
+    </div>
+
+    <div class="dia">
+        <h3>Quinta</h3>
+        <button>+</button>
+        <ul id="quinta"></ul>
+    </div>
+
+    <div class="dia">
+        <h3>Sexta</h3>
+        <button>+</button>
+        <ul id="sexta"></ul>
+    </div>
+
+</div>
+        <section id="secacao-tarefas-pendentes">
+            <h2 class="Pendentes-tarefa">Tarefas Pendentes de hoje</h2>
+            <ul id="lista-de-tarefas"></ul>
+        </section>
+        <nav>
+            <ul class="menu-de-navegaçao">
+                <li class="tarefa-afazer">Tarefa 1 <input type="text" placeholder="cheklist"><input
+                        type="checkbox">estudar cometarios em html</li>
+                <li class="tarefa-afazer">Tarefa 2 <input type="text" placeholder="cheklist"><input
+                        type="checkbox">começar o estrutura de um projeto</li>
+                <li class="tarefa-afazer">Tarefa 3 <input type="text" placeholder="cheklist"><input
+                        type="checkbox">fazer o resumo da aula de cometarios</li>
+            </ul>
+        </nav>
+
+
+        <div class="barra">
+            <div class="progresso" id="barra-de-proguesso"></div>
+        </div>
+
+        <footer class="creditos">Bruno Da Silva De Oliveira</footer>
+
+</body>
+
+</html>
